@@ -16,4 +16,5 @@ def get_listening_ports():
 
 if __name__ == "__main__":
     for row in get_listening_ports():
-        print(row["program"], row["address"])
+        label = "EXPOSED" if row["address"].startswith("*:") else "local"
+        print(label, row["program"], row["address"])
