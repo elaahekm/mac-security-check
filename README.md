@@ -8,6 +8,7 @@ It only reads system information and never changes anything.
 - Firewall status
 - FileVault (disk encryption) status
 - SIP (System Integrity Protection) status
+- Gatekeeper (app download protection) status
 - Listening TCP ports, marked as:
   - `EXPOSED`: listening on all network interfaces (`*`)
   - `local`: listening only on this Mac (`127.0.0.1`)
@@ -29,6 +30,7 @@ Settings:
    OK   Firewall
    OK   FileVault
    OK   SIP
+   OK   Gatekeeper
 
 Listening ports:
    EXPOSED ControlCe *:7000
@@ -38,7 +40,7 @@ Listening ports:
 ## Files
 
 - `check_ports.py`: lists listening ports (uses `lsof`)
-- `security_checks.py`: checks Firewall, FileVault and SIP
+- `security_checks.py`: checks Firewall, FileVault, SIP and Gatekeeper
 - `report.py`: combines both into one report
 
 ## Notes
