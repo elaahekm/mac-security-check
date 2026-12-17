@@ -21,6 +21,15 @@ source venv/bin/activate
 python report.py
 ```
 
+## Running tests
+
+```
+pip install pytest
+pytest
+```
+
+The tests use fake command output, so they do not read your real system settings.
+
 ## Example output
 
 ```
@@ -42,6 +51,8 @@ Listening ports:
 - `check_ports.py`: lists listening ports (uses `lsof`)
 - `security_checks.py`: checks Firewall, FileVault, SIP and Gatekeeper
 - `report.py`: combines both into one report
+- `test_check_ports.py`: tests for `check_ports.py`
+- `test_security_checks.py`: tests for `security_checks.py`
 
 ## Notes
 
