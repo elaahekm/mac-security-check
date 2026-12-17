@@ -52,6 +52,7 @@ Listening ports:
 - `security_checks.py`: checks Firewall, FileVault, SIP and Gatekeeper
 - `report.py`: combines both into one report
 - `test_check_ports.py`: tests for `check_ports.py`
+- `test_report.py`: tests for `report.py`
 - `test_security_checks.py`: tests for `security_checks.py`
 
 ## Notes
