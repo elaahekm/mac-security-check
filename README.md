@@ -24,7 +24,7 @@ python report.py
 ## Running tests
 
 ```
-pip install pytest
+pip install -r requirements.txt
 pytest
 ```
 
