@@ -1,4 +1,4 @@
-from check_ports import get_listening_ports
+from check_ports import get_listening_ports, label_for
 from security_checks import check_security
 
 
@@ -11,7 +11,7 @@ def main():
     print()
     print("Listening ports:")
     for row in get_listening_ports():
-        label = "EXPOSED" if row["address"].startswith("*:") else "local"
+        label = label_for(row["address"])
         print("  ", label, row["program"], row["address"])
 
 
