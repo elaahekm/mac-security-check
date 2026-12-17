@@ -1,5 +1,7 @@
 # mac-security-check
 
+[![Tests](https://github.com/elaahekm/mac-security-check/actions/workflows/tests.yml/badge.svg)](https://github.com/elaahekm/mac-security-check/actions/workflows/tests.yml)
+
 A small defensive tool that checks the security state of my own Mac.
 It only reads system information and never changes anything.
 
